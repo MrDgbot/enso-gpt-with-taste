@@ -1,1 +1,1 @@
-Prompts rendered from NB-Corp/gpt-with-taste 0.1.0 at commit 079fb262b4d7932515ba4e6341fd57b6f2122f4a (MIT, see THIRD_PARTY_LICENSE).
+Prompts rendered from NB-Corp/gpt-with-taste 2.1.0 at commit f4b569274a16cbf0268e802620dd863f44efcefd (MIT, see THIRD_PARTY_LICENSE).
